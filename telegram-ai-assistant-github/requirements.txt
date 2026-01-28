@@ -1,0 +1,7 @@
+python-telegram-bot>=21.0
+apscheduler==3.10.4
+python-dotenv==1.0.0
+groq==0.4.1
+sqlalchemy>=2.0.35
+pytz==2023.3
+dateparser==1.2.0
